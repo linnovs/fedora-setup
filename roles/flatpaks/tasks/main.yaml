@@ -11,6 +11,7 @@
     state: present
     remote: flathub
   loop:
+    - "com.bilingify.readest"
     - "com.github.tchx84.Flatseal"
     - "com.usebottles.bottles"
     - "io.github.seadve.Kooha"
