@@ -71,7 +71,6 @@
       - "git"
       - "git-delta"
       - "git-lfs"
-      - "lazygit"
       - "neovim"
       - "podman"
       - "podman-compose"
