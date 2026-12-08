@@ -83,7 +83,7 @@
       - "fcitx5-rime"
       - "kdeconnectd"
       - "libreoffice"
-      - "luciole"
+      - "luciole-nightly"
       - "mpv"
       - "nwg-look"
       - "qalculate-gtk"
